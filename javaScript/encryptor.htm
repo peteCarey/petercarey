@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<!-- Author - Peter Carey
+To be viewed in the browser Mozilla Firefox 7.0.1 -->
+<head>
+<link rel="stylesheet" type="text/css" href="style.css" />
+<title>Encryptor</title>
+<script type="text/JAVASCRIPT"> 
+function updateSetting(value) {
+	var wordPhrase = new Array();
+	wordPhrase="keep the winter chill away with this lightweight yet warm baselayer Oasis uses light smooth merino wool in a close fitting enhanced cut to provide comfort";
+	var wordIs;	
+	wordIs = wordPhrase.split(" ");	
+	var theAlphabet; 
+	theAlphabet = "abcdefghijklmnopqrstuvwxyz";
+	var myArray; // will hold the results array
+	myArray = new Array();
+	var myStr;	
+	myStr = value.toLowerCase(); // ensures text input is converted to lower case if not already
+	var theLength;
+	// obtain the length (size) of the input string
+	theLength = myStr.length;
+	var theChar;
+	var whereabouts;
+	var i;	
+	for (i = 0; i < theLength; i++){
+		// returns the character at the specified index in a string
+		theChar = myStr.charAt(i);
+		//whereabouts holds the index number of the letter in theAlphabet string 	 		
+		whereabouts = theAlphabet.indexOf(theChar);			
+		try	{
+			//if whereabouts exists put the connected word from the wordPhrase array into the results 	array. If it doesn't exist the value -1 will be returned.
+			if (whereabouts != -1){
+				myArray[i] = wordIs[whereabouts];
+				// join the elements of the results array into a string and display the string in the inner html of the results div
+				document.getElementById('results').innerHTML=myArray.join(" ");
+				}
+			else {	// a character other than a letter has been entered	
+					alert("Please enter letter characters only");
+					// put the focus onto the 'Enter Word' text field
+					document.getElementById('valueEntered').select();
+					// ensure error message only displays once
+					return;									
+				}	
+			}	
+		catch(error)  {
+				alert(error.message);  			
+			}
+	}
+}
+
+function clearFields(){
+	// ensure entry text box and results field are empty whe page loads or is refreshed.
+	document.getElementById('valueEntered').value = "";
+	document.getElementById('results').innerHTML= "";
+}	
+</script>
+</head>
+<body onload = "clearFields()">
+	<div id="wrapper">
+		<h1>Javascript Encryptor </h1>
+		<div id="content">
+			<form name="form1">
+				<label>Enter Word:</label> <input type="text" name="valueEntered" id = "valueEntered" value="" />						
+				<br /><button type="button" onClick="updateSetting(valueEntered.value)">Send</button>
+			</form>	
+			<label>Encrypted Version :</label> <div id="results"></div>
+			<br />	
+		</div>
+	</div>
+</body>
+</html>

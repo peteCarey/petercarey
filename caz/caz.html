@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+    <style>
+      p {
+        margin: auto;
+        padding: 20px;
+        text-align: left;
+        font-family: verdana;
+        font-size: 20px;
+      }
+    </style>
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <h1>Vehicle Mileage Estimator</h1>
+    <h2></h2>
+    <button
+      type="button"
+      onclick="window.open('http://petercarey.co.uk/caz/form_vehicle.html','_blank')"
+    >
+      Vehicle Mileage Estimator
+    </button>
+    <p id="demo"></p>
+    <p>
+      In order to calculate the valuation of a vehicle, one of the things needed
+      is an estimate of its current mileage. This is done by looking at data
+      points in the vehicle's history to estimate the vehicle's average annual
+      mileage. From it is projected forward from the most recent event to work
+      out how many miles it will have likely done until now.The annual mileage
+      is calculated between the data points and then the average of those is
+      taken.
+    </p>
+    <p>
+      The vehicle has a timeline of events that have occurred over the vehicle's
+      life, such as
+    </p>
+    <p>Advertised for sale</p>
+    <p>MOT test (roadworthy test)</p>
+    <p>Change of VRM (the numberplate changes)</p>
+    <p>
+      This program provides a way to estimate a vehicle's current mileage using
+      the timeline. Calculate the average annual mileage using the events in the
+      timeline. Estimate the vehicle's current mileage by projecting from the
+      most recent event, using the average annual mileage. If there are no
+      timeline events with mileage, a calculation using 7,900 miles per year is
+      used as the average.
+    </p>
+    <p>
+      Tab between the input fields and enter data in them, to enable the average
+      mileage to be calculated.
+    </p>
+    <p>The program was coded using Typescript. Which goes through the TypeScript compiler
+       and is built to JavaScript.</p>
+    <p>To see the relevant files, click on the the buttons below.</a></p>
+    <p><button
+      type="button"
+      onclick="window.open('http://petercarey.co.uk/javascript/app.ts','_blank')"
+    >
+     Typescript
+    </button></p>
+    <p><button
+      type="button"
+      onclick="window.open('http://petercarey.co.uk/javascript/app.js','_blank')"
+    >
+     JavaScript
+    </button></p>
+    <p><button
+      type="button"
+      onclick="window.open('http://petercarey.co.uk/','_blank')"
+    >
+      Back
+    </button></p>
+  </body>
+</html>

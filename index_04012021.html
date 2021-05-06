@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8">
+	<title>Peter Carey</title>
+   <!--make sure mobile devices display the page at the proper scale	-->
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <!--[if lt IE 9]>
+     <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+   <![endif]-->
+   <link
+     href="_css/main.css"
+     rel="stylesheet"
+     type="text/css"
+     media="screen, projection"
+   />
+   <link
+     href="_css/jquery_widgets.css"
+     rel="stylesheet"
+     media="screen, projection"
+   />
+   <link
+     href="_css/tablet.css"
+     rel="stylesheet"
+     type="text/css"
+     media="all and (min-width: 481px) and (max-width: 768px)"
+   />
+   <link
+     href="_css/mobile.css"
+     rel="stylesheet"
+     type="text/css"
+     media="all and (min-width: 0px) and (max-width: 480px)"
+   />
+
+
+
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet" /><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script><script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<style type="text/css">body {
+      font: 20px Montserrat, sans-serif;
+      line-height: 1.8;
+      color: #f5f6f7;
+  }
+  p {font-size: 16px;}
+  .margin {margin-bottom: 45px;}
+  .bg-1 { 
+      background-color: #1abc9c; /* Green */
+      color: #ffffff;
+  }
+  .bg-2 { 
+      background-color: #474e5d; /* Dark Blue */
+      color: #ffffff;
+  }
+  .bg-3 { 
+      background-color: #ffffff; /* White */
+      color: #555555;
+  }
+  .bg-4 { 
+      background-color: #2f2f2f; /* Black Gray */
+      color: #fff;
+  }
+  .container-fluid {
+      padding-top: 0px;
+      padding-left: 0px;
+      padding-bottom: 70px;
+  }
+  .navbar {
+      padding-top: 15px;
+      padding-bottom: 15px;
+      border: 0;
+      border-radius: 0;
+      margin-bottom: 0;
+      font-size: 12px;
+      letter-spacing: 5px;
+  }
+  .navbar-nav  li a:hover {
+      color: #1abc9c !important;
+  }
+  .dropdown-menu{
+    background-color: #e1d8b9;
+    min-width: 240px;
+    padding: 5px 15px;
+
+  }
+  a {
+  color: #337ab7; 
+  text-decoration: underline;
+}
+a:link, a:visited {
+    color: #ffffff;
+    text-decoration:underline;
+}
+a:hover,
+a:focus {
+  color:  #e1d8b9;
+  text-decoration: underline;
+}
+a:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+  </style>
+   <script src="scripts/ajax.js"></script>
+</head>
+<body><!-- Navbar -->
+  
+ <!-- <nav class="navbar navbar-default">
+<div class="container">
+<div class="navbar-header"><button class="navbar-toggle" data-target="#myNavbar" data-toggle="collapse" type="button"></button><a class="navbar-brand" href="#">Home </a></div>
+-->
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+  <!-- Brand -->
+  <a class="navbar-brand" href="#">Home</a>
+
+  <!-- Links -->
+  <!--<ul class="navbar-nav">-->
+  <ul class="nav navbar-nav navbar-right">
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/php/register.php">Register</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/create_topic.php">Forum</a>
+    </li>
+
+    <!-- Dropdown -->
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+        Javascript
+      </a>
+      <div class="dropdown-menu">
+        <a class="dropdown-item" href="http://petercarey.co.uk/javascript/form_vehicle.html">Mileage Estimator</a></br>
+        <a class="dropdown-item" href="http://petercarey.co.uk/javascript/encryptor.htm">Encryptor</a></br>
+        <a class="dropdown-item" href="http://petercarey.co.uk/javascript/boxes.html">Boxes</a></br>
+      </div>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/php/test_carey.php">PHP</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/javascript/style.css.txt">CSS</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/c/PLANNER.C.txt">C</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="http://petercarey.co.uk/perlProgramming/perl_programming.docx">Perl</a>
+    </li>
+  </ul>
+</nav>
+
+</div>
+</nav>
+<!-- First Container -->
+
+<div class="container-fluid bg-1 text-center">
+ 
+  <div id="weather" class="callOut hidden">
+    <img src="_images/couple_sunset.jpg" class="fallback" />
+  </div>
+
+<h3 class="margin">Peter Carey</h3>
+<img alt="me in Corfu" class="img-responsive img-circle margin" height="350" src="IMG_0076.JPG" style="display:inline" width="350" />
+<h3>I&#39;m a Web Developer and Programmer</h3>
+
+</div>
+<!-- Second Container -->
+
+<div class="container-fluid bg-2 text-center">
+
+<h3 class="margin">Welcome</h3>
+
+<p>For an example of a website I have developed, please select this link <a href="http://www.newbrightononline.petercarey.co.uk/newbrightononline.htm"> New Brighton Online</a></p>
+
+<p>The website is responsive and has been developed with the Bootstrap framework.</p>
+
+<p><a href="http://petercarey.co.uk/javascript/boxes.html">boxes</a></p>
+</div>
+<!-- Third Container (Grid) -->
+
+<div class="container-fluid bg-3 text-center">
+<h3 class="margin">Examples of my work</h3>
+&nbsp;
+
+<div class="row">
+<div class="col-sm-4">
+<p>Please select the navigation bar at the top of the screen to see some of my coding examples. More examples to follow soon.</p>
+<img alt="Sunset in Corfu" class="img-responsive margin" src="IMG_0090.JPG" style="width:100%" /></div>
+
+<div class="col-sm-4">
+<p>Sunset in the Greek island of Corfu in August. I went there on holiday a few years ago.</p>
+<img alt="Sunset in Corfu" class="img-responsive margin" src="IMG_0091.JPG" style="width:100%" /></div>
+
+<div class="col-sm-4">
+<p>Another picture of the sunset in Corfu. Again in the month of August. It&#39;s a lovely time of the year. Very hot though.</p>
+<img alt="Sunset in Corfu" class="img-responsive margin" src="IMG_0092.JPG" style="width:100%" /></div>
+</div>
+
+</div>
+<!-- Footer -->
+
+<footer class="container-fluid bg-4 text-center">
+<p>Peter Carey</p>
+</footer>
+</body>
+</html>
