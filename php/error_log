@@ -1,0 +1,275 @@
+[19-Mar-2019 20:21:03 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 20:21:03 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 20:38:23 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 20:38:23 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 22:53:35 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 22:53:35 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 22:58:59 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[19-Mar-2019 22:58:59 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 21:28:11 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 21:28:11 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 21:28:32 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/view_topic.php on line 11
+[20-Mar-2019 22:04:22 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 22:04:22 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 22:04:48 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 22:04:48 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 22:09:39 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[20-Mar-2019 22:09:39 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:17:23 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:17:23 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:17:39 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:17:39 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:22:18 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:22:18 UTC] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:38:54 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 20:38:54 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 21:13:05 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 21:13:05 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[26-Mar-2019 21:13:05 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[27-Mar-2019 22:04:16 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[27-Mar-2019 22:04:16 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[27-Mar-2019 22:15:33 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/add_answer.php on line 10
+[27-Mar-2019 22:17:38 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/add_answer.php on line 10
+[27-Mar-2019 22:17:48 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/add_answer.php on line 10
+[27-Mar-2019 22:19:20 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'root'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_answer.php on line 10
+[27-Mar-2019 22:39:52 UTC] PHP Warning:  mysqli::mysqli(): (HY000/1045): Access denied for user 'peterca5_root'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_answer.php on line 10
+[28-Mar-2019 21:57:50 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Mar-2019 21:40:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Apr-2019 03:26:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Apr-2019 13:35:26 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Apr-2019 19:09:35 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Apr-2019 19:35:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:35:22 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'108.167.137.104' (using password: NO) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:42:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:42:21 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:42:57 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:42:57 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:44:52 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:44:52 UTC] PHP Warning:  mysql_connect(): Access denied for user 'pete'@'108.167.137.104' (using password: YES) in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:52:26 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:52:26 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:52:26 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:54:20 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:54:20 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:54:20 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:58:07 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:58:07 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 19:58:07 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:00:40 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:00:40 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:00:40 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:02:02 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:02:02 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:02:02 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:34 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:34 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:34 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:44 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:44 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:22:44 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:26:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:26:33 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:26:33 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:29 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:29 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:29 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:37 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:37 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:37 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:46 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:42:46 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:46:19 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:46:19 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:46:19 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:31 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:31 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:31 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:40 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:40 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:49:40 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:52:35 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:52:35 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:52:35 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:53:15 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:53:15 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:53:15 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:59:15 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:59:15 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[03-Apr-2019 20:59:15 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[04-Apr-2019 19:06:53 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home2/peterca5/public_html/php/add_topic.php on line 10
+[04-Apr-2019 19:06:53 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[04-Apr-2019 19:06:53 UTC] PHP Warning:  mysql_connect(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home2/peterca5/public_html/php/add_topic.php on line 10
+[07-Apr-2019 07:15:40 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Apr-2019 09:06:20 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Apr-2019 14:16:17 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[26-Apr-2019 12:10:32 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Apr-2019 22:27:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-May-2019 22:34:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-May-2019 15:01:10 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[12-May-2019 13:22:45 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[13-May-2019 10:36:41 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[19-May-2019 11:01:53 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-May-2019 12:16:05 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[27-May-2019 18:00:53 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Jun-2019 04:54:23 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Jun-2019 19:37:49 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Jun-2019 05:17:22 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[21-Jun-2019 04:24:33 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Jul-2019 21:19:25 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Jul-2019 09:05:43 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Jul-2019 23:44:20 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[22-Jul-2019 23:01:23 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Jul-2019 14:31:37 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Aug-2019 07:20:15 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[10-Aug-2019 16:46:47 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[17-Aug-2019 22:39:39 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Sep-2019 16:54:38 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Sep-2019 22:34:42 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Sep-2019 09:29:50 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Sep-2019 23:38:53 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Sep-2019 00:42:07 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Sep-2019 10:22:40 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Sep-2019 10:39:27 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[19-Sep-2019 23:51:05 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-Sep-2019 15:28:34 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-Sep-2019 20:07:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Oct-2019 11:53:18 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Oct-2019 17:31:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[14-Oct-2019 06:36:50 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[14-Oct-2019 18:03:35 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Oct-2019 05:40:27 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[21-Oct-2019 08:37:58 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[22-Oct-2019 23:33:24 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[26-Oct-2019 03:46:50 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[29-Oct-2019 14:10:46 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Oct-2019 21:03:14 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Nov-2019 03:18:34 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:18:55 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:18:58 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:00 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:02 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:05 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:07 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:10 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:15 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:17 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Nov-2019 20:19:20 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Nov-2019 05:10:38 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Nov-2019 19:02:25 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[29-Nov-2019 08:01:21 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Dec-2019 17:10:51 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Dec-2019 02:48:06 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[12-Dec-2019 12:28:01 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[19-Jan-2020 03:16:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Jan-2020 00:12:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Jan-2020 15:23:45 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Feb-2020 23:16:19 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Feb-2020 09:28:16 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[12-Feb-2020 12:44:06 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[13-Feb-2020 06:39:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[24-Feb-2020 01:57:32 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[29-Feb-2020 00:03:12 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Mar-2020 05:53:11 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Mar-2020 04:10:49 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Mar-2020 21:14:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Mar-2020 01:31:18 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Mar-2020 03:01:55 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Mar-2020 06:40:07 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Mar-2020 06:40:07 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Mar-2020 18:43:25 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[28-Mar-2020 01:27:27 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Apr-2020 02:42:00 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Apr-2020 09:17:57 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Apr-2020 22:21:26 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Apr-2020 00:01:29 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Apr-2020 19:46:26 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[10-Apr-2020 19:23:07 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[12-Apr-2020 18:08:16 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[23-Apr-2020 08:27:27 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[23-Apr-2020 13:07:18 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[24-Apr-2020 05:45:20 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-May-2020 16:06:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[10-May-2020 16:57:37 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-May-2020 01:22:33 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-May-2020 03:24:58 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-May-2020 14:31:25 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-May-2020 01:50:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jun-2020 19:15:53 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Jun-2020 00:43:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Jun-2020 00:41:03 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[12-Jun-2020 03:18:54 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Jun-2020 08:53:29 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[23-Aug-2020 13:37:57 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[23-Aug-2020 13:37:58 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[29-Aug-2020 17:28:05 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Aug-2020 12:24:14 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Sep-2020 11:50:03 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Sep-2020 20:41:43 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[07-Sep-2020 03:43:50 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[07-Sep-2020 19:04:01 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Sep-2020 03:03:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Sep-2020 16:14:26 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Sep-2020 16:40:24 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[13-Sep-2020 17:00:14 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[13-Sep-2020 17:02:26 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[13-Sep-2020 17:57:24 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Sep-2020 10:54:59 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[20-Sep-2020 22:18:00 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[23-Sep-2020 16:10:56 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[27-Sep-2020 22:25:24 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Sep-2020 00:18:07 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Sep-2020 09:19:19 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Sep-2020 13:33:20 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Oct-2020 09:34:43 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Oct-2020 01:28:14 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Oct-2020 01:41:56 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Oct-2020 22:05:23 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Oct-2020 13:00:36 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[07-Oct-2020 04:24:19 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Oct-2020 10:21:01 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Oct-2020 22:20:46 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[17-Oct-2020 15:49:15 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[21-Oct-2020 03:38:40 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[22-Oct-2020 21:33:05 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[24-Oct-2020 11:02:21 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-Oct-2020 00:14:43 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[28-Oct-2020 03:46:15 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Oct-2020 12:56:05 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Nov-2020 10:25:37 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Nov-2020 10:52:17 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Nov-2020 11:09:10 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Nov-2020 16:22:36 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[03-Nov-2020 20:27:00 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Nov-2020 07:23:04 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Nov-2020 04:03:10 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[07-Nov-2020 23:29:18 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[08-Nov-2020 22:53:39 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Nov-2020 10:24:53 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[09-Nov-2020 10:25:49 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[11-Nov-2020 17:36:57 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[16-Nov-2020 07:30:36 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-Nov-2020 11:17:56 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Nov-2020 05:16:14 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[30-Nov-2020 05:25:58 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Dec-2020 14:09:27 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[15-Dec-2020 05:09:23 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[17-Dec-2020 08:12:06 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[18-Dec-2020 02:13:37 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[19-Dec-2020 04:11:25 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[20-Dec-2020 11:19:03 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[22-Dec-2020 23:46:56 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[25-Dec-2020 17:30:55 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[31-Dec-2020 14:59:00 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[01-Jan-2021 17:25:42 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jan-2021 05:15:17 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jan-2021 05:21:48 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jan-2021 05:36:04 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jan-2021 07:30:53 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[04-Jan-2021 09:25:17 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[05-Jan-2021 04:22:30 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[06-Mar-2021 20:47:55 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[02-Apr-2021 05:43:05 America/Boise] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home2/peterca5/public_html/php/config.php on line 10
+[07-May-2021 12:46:40 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/view_topic.php on line 11
+[07-May-2021 12:49:17 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home2/peterca5/public_html/php/view_topic.php on line 11
