@@ -144,3 +144,6 @@ function titlesAndNames() {
     }
   }
 }
+document.getElementById("showTitles").addEventListener("click", function () {
+  document.getElementById("demo").innerHTML = titlesAndNames();
+});

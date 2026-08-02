@@ -1,62 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
-    <style>
-      p {
-        margin: auto;
-        padding: 20px;
-        text-align: left;
-        font-family: verdana;
-        font-size: 20px;
-      }
-    </style>
-    <script src="main.js"></script>
+    <meta charset="utf-8" />
+    <title>Game of Thrones JavaScript Example</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl"
+      crossorigin="anonymous"  />
+    <script src="main.js" defer></script>
   </head>
   <body>
-    <h1>Game of Thrones</h1>
-    <h2></h2>
-    <button
-      type="button"
-      onclick="document.getElementById('demo').innerHTML = titlesAndNames()"
-    >
-      Click me to display Titles and Names.
-    </button>
-    <p id="demo"></p>
-    <p>
-      The file main.js has a data object which includes the characters titles,
-      first names and last names.
-    </p>
-    <p>
-      The function sorts by first name with the character titles prepended and
-      concatenates the characters titles and names following the rules below.
-    </p>
-    <p>Title formatting rules:</p>
-    <p>
-      For a character with a single title: `King of the Castle Mark Zuckerberg`
-    </p>
-    <p>
-      For a character with more than one title: `King of the Castle and Watcher
-      of People Mark Zuckerberg`
-    </p>
-    <p>
-      Optionally, for characters with more than two titles: `King of the Castle,
-      Watcher of People and Brogrammer Mark Zuckerberg`.
-    </p>
-    <p>To see the javaScript file, click on the the button below.</a></p>
-    <p><button
-      type="button"
-      onclick="window.open('http://petercarey.co.uk/kukri/main.js','_blank')"
-    >
-     JavaScript
-    </button></p>
-    <p><button
-      type="button"
-      onclick="window.open('http://petercarey.co.uk/','_blank')"
-    >
-     Back
-    </button></p>
+    <div class="container py-4">
+      <h1>Game of Thrones</h1>
+      <h2></h2>
+      <button id="showTitles" class="btn btn-primary">
+        Display Titles and Names
+      </button>
+      <p id="demo"></p>
+      <div class="container mt-4">
+        The file main.js has a data object which includes the characters titles,
+        first names and last names.
+      </div>
+      <div class="container mt-4">
+        The function sorts by first name with the character titles prepended and
+        concatenates the characters titles and names following the rules below.
+      </div>
+      <H3>Formatting rules:</h3>
+    <ul>
+      <li>
+        For a character with a single title: `King of the Castle Mark
+        Zuckerberg`
+      </li>
+      <li>
+        For a character with more than one title: `King of the Castle and
+        Watcher of People Mark Zuckerberg`
+      </li>
+      <li>
+        Optionally, for characters with more than two titles: `King of the
+        Castle, Watcher of People and Brogrammer Mark Zuckerberg`.
+      </li>
+    </ul>
+    <a class="btn btn-primary me-2" href="main.js">
+        View JavaScript
+    </a>
+    <a class="btn btn-secondary" href="/">
+        Home
+    </a>
   </body>
 </html>
