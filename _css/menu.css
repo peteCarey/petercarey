@@ -1,0 +1,80 @@
+body {
+  font:
+    20px Montserrat,
+    sans-serif;
+  line-height: 1.8;
+  color: #f5f6f7;
+}
+p {
+  font-size: 16px;
+}
+.margin {
+  margin-bottom: 45px;
+}
+.bg-1 {
+  background-color: #1abc9c; /* Green */
+  color: #ffffff;
+}
+.bg-2 {
+  background-color: #474e5d; /* Dark Blue */
+  color: #ffffff;
+}
+.bg-3 {
+  background-color: #ffffff; /* White */
+  color: #555555;
+}
+.bg-4 {
+  background-color: #2f2f2f; /* Black Gray */
+  color: #fff;
+}
+
+.container-fluid {
+  padding-top: 0px;
+  padding-left: 0px;
+  padding-bottom: 25px;
+}
+
+.navbar {
+  padding-top: 15px;
+  padding-left: 5rem;
+  padding-bottom: 0px;
+  border: 0;
+  border-radius: 0;
+  margin-bottom: 0;
+  font-size: 1.25rem;
+  letter-spacing: 5px;
+}
+.navbar-nav li a:hover {
+  color: #1abc9c !important;
+}
+
+.nav-item {
+  padding-left: 3rem;
+}
+
+.dropdown-menu {
+  background-color: #e1d8b9;
+  min-width: 240px;
+  padding: 5px 15px;
+}
+a {
+  color: #337ab7;
+  text-decoration: underline;
+}
+a:link,
+a:visited {
+  color: #ffffff;
+  text-decoration: underline;
+}
+a:hover,
+a:focus {
+  color: #e1d8b9;
+  text-decoration: underline;
+}
+a:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0, 0, 0, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
